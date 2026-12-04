@@ -1,0 +1,55 @@
+# Configuration de Pages CMS pour le site Saveurs de Corée
+# Ce fichier ne sert QU'À l'interface d'édition (app.pagescms.org).
+# Il ne modifie rien sur le site lui-même.
+#
+# Un seul écran est proposé : les prix de la carte.
+# Les prix sont enregistrés dans assets/data/prix.json, que le site lit
+# automatiquement pour afficher les prix sur toutes les pages.
+
+content:
+  - name: prix
+    label: Prix de la carte
+    type: file
+    path: assets/data/prix.json
+    format: json
+    fields:
+      - name: maj
+        label: Dernière mise à jour
+        type: string
+        hidden: true
+
+      - name: plats
+        label: Plats et boissons
+        description: >-
+          Les prix sont en euros, avec un point pour les centimes
+          (exemple : 12.5 pour 12,50 €). Laisser 0 tant que le prix
+          n'est pas connu.
+        type: object
+        list: true
+        fields:
+          - name: id
+            type: string
+            hidden: true
+
+          - name: nom
+            label: Nom du plat
+            type: string
+            readonly: true
+
+          - name: salle
+            label: Prix sur place / à emporter (€)
+            type: number
+            options:
+              min: 0
+
+          - name: livre
+            label: Prix livré Deliveroo (€)
+            type: number
+            options:
+              min: 0
+
+          - name: vegan
+            label: Option végane (€)
+            type: number
+            options:
+              min: 0
