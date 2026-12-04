@@ -4,7 +4,7 @@
     {
       "id": "menu-dejeuner",
       "nom": "Menu déjeuner",
-      "salle": 0.0,
+      "salle": 13.5,
       "livre": 16.3
     },
     {
@@ -16,36 +16,36 @@
     {
       "id": "raviolis",
       "nom": "Raviolis coréens avec salade",
-      "salle": 7.0,
+      "salle": 7,
       "livre": 9.3
     },
     {
       "id": "raviolis-vege",
       "nom": "Raviolis coréens végétariens",
-      "salle": 0.0,
+      "salle": 0,
       "livre": 9.3
     },
     {
       "id": "kimchi-tofu",
       "nom": "Kim-chi avec tofu frit",
-      "salle": 6.0,
-      "livre": 8.0
+      "salle": 6,
+      "livre": 8
     },
     {
       "id": "kimchi",
       "nom": "Kim-chi",
-      "salle": 4.0,
+      "salle": 4,
       "livre": 6.5
     },
     {
       "id": "soupe-poulet",
       "nom": "Soupe aux raviolis coréens au poulet",
-      "salle": 10.0
+      "salle": 10
     },
     {
       "id": "soupe-vege",
       "nom": "Soupe aux raviolis coréens végétarienne",
-      "salle": 10.0
+      "salle": 10
     },
     {
       "id": "ramen-legumes",
@@ -55,26 +55,26 @@
     {
       "id": "menu-ramen",
       "nom": "Menu ramen",
-      "salle": 13.0
+      "salle": 13
     },
     {
       "id": "bibimbap-vege",
       "nom": "Bi-bim-bap végé",
       "salle": 12.5,
-      "livre": 16.0
+      "livre": 16
     },
     {
       "id": "bibimbap-vegan",
       "nom": "Bi-bim-bap végan",
-      "salle": 0.0,
+      "salle": 0,
       "livre": 15.5
     },
     {
       "id": "bibimbap-temple",
       "nom": "Bi-bim-bap de temple",
       "salle": 13.5,
-      "livre": 17.0,
-      "vegan": 13.0
+      "livre": 17,
+      "vegan": 13
     },
     {
       "id": "dubu-deopbap",
@@ -85,32 +85,32 @@
       "id": "kimbap-vege",
       "nom": "Kimbap végé",
       "salle": 11.5,
-      "livre": 15.0
+      "livre": 15
     },
     {
       "id": "nouilles-tofu",
       "nom": "Nouilles au tofu",
-      "salle": 0.0,
+      "salle": 0,
       "livre": 14.5
     },
     {
       "id": "bibimbap",
       "nom": "Bi-bim-bap",
       "salle": 12.5,
-      "livre": 16.0,
-      "vegan": 12.0
+      "livre": 16,
+      "vegan": 12
     },
     {
       "id": "bulgogi",
       "nom": "Bœuf bul-go-gi deop-bap",
-      "salle": 12.0,
-      "livre": 15.0
+      "salle": 12,
+      "livre": 15
     },
     {
       "id": "nouilles-crevettes",
       "nom": "Nouilles sautées aux crevettes",
-      "salle": 12.0,
-      "livre": 15.0
+      "salle": 12,
+      "livre": 15
     },
     {
       "id": "dakgalbi",
@@ -120,14 +120,14 @@
     {
       "id": "dakgangjeong",
       "nom": "Dak-gang-jeong",
-      "salle": 13.0,
+      "salle": 13,
       "livre": 14.5
     },
     {
       "id": "kimbap",
       "nom": "Kimbap",
       "salle": 11.5,
-      "livre": 15.0
+      "livre": 15
     },
     {
       "id": "jumeokbap",
@@ -160,8 +160,8 @@
     {
       "id": "mochis",
       "nom": "Assortiment de 3 mochis",
-      "salle": 0.0,
-      "livre": 4.0
+      "salle": 0,
+      "livre": 4
     }
   ]
 }
